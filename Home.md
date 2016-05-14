@@ -12,24 +12,24 @@ Completing documentation as usual took almost the same amount of time as coding.
 
 Result is in the repo. There are branches and pull-requests to show the progress.
 
-# master
+## master
 This branch has the final solution all merged. It makes it easier for review as sites like godoc.org or go-report use the master branch by default.
 
-# base
+## base
 Is a start point branch. This exists only to create pull-request that show the progress.
 
-# basic
+## basic
 This branch has the basic implementation that has only Init, Add and Remove.
 https://github.com/kavehmz/crdt/pull/8
 
-# extended
+## extended
 This branch adds Exits and List functionalities to LWW.
 https://github.com/kavehmz/crdt/pull/6
 
-# redis
+## redis
 This branch adds a new TimedSet underlying that uses redis.
 https://github.com/kavehmz/crdt/pull/10
 
-All changes have 100% coverage, tests passing and documents included. Badges are included in README.
+All changes have 100% coverage, tests passing and documents included.
  
 
