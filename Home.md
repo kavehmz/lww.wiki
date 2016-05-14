@@ -1,0 +1,36 @@
+Welcome to the crdt wiki!
+
+I started working on this problem on a Friday evening.
+
+First step was preparing the environment setup like travis to make sure in next steps I can focus on writing my tests and code.
+
+Design decisions were simple. It needed an underlying to save data in a specific way (TimedSet) and logic above it to use them provide a solution (LWW). There was no reason for those two parts to be strongly coupled. So TimedSet defined the interface required for the underlying and that was all LWW could care about.
+
+I choose Go as the language as I am finding it more productive tool to implement code nowadays. Tests and coding and some documentation along the way took few hours.
+
+Documentation as usual took almost the same amount of time as coding. Programming people to understand the concept and way of the tool is a challenge of its own and needs some thought.
+
+Result is in the repo.
+
+# master
+This branch has the final solution all merged.
+
+# base
+Is a start point branch. This exists only to create pull-request that show the progress.
+https://github.com/kavehmz/crdt/pull/8
+
+# basic
+This branch has the basic implementation that has only Init, Add and Remove.
+
+# extended
+This branch adds Exits and List functionalities to LWW.
+https://github.com/kavehmz/crdt/pull/6
+
+# redis
+This branch adds a new TimedSet underlying that uses redis.
+https://github.com/kavehmz/crdt/pull/10
+
+All changes have 100% coverage, tests passing and documents included.
+ 
+
+
