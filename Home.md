@@ -20,14 +20,17 @@ Is a start point branch. This exists only to create pull-request that show the p
 
 ## basic
 This branch has the basic implementation that has only Init, Add and Remove.
+
 https://github.com/kavehmz/crdt/pull/8
 
 ## extended
 This branch adds Exits and List functionalities to LWW.
+
 https://github.com/kavehmz/crdt/pull/6
 
 ## redis
 This branch adds a new TimedSet underlying that uses redis.
+
 https://github.com/kavehmz/crdt/pull/10
 
 All changes have 100% coverage, tests passing and documents included.
