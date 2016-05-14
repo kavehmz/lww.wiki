@@ -4,7 +4,7 @@ I started working on this problem on a Friday evening.
 
 First step was preparing the environment setup like travis to make sure in next steps I can focus on writing my tests and code.
 
-Design decisions were simple. It needed an underlying to save data in a specific way (TimedSet) and logic above it to use them provide a solution (LWW). There was no reason for those two parts to be strongly coupled. So TimedSet defined the interface required for the underlying and that was all LWW could care about.
+Design decisions were simple. It needed an underlying to save data in a specific way (TimedSet) and logic above it to use them (LWW). There was no reason for those two parts to be strongly coupled. So TimedSet defined the interface required for the underlying and that was all LWW could care about.
 
 I choose Go as the language as I am finding it more productive tool to implement code nowadays. Tests and coding and some documentation along the way took few hours.
 
