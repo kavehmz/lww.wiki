@@ -1,4 +1,4 @@
-Welcome to the crdt wiki!
+Note: I will rename this repo from crdt to lww.
 
 I started working on this problem on a Friday evening.
 
