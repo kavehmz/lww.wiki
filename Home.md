@@ -1,4 +1,5 @@
 Note: I will rename this repo from crdt to lww.
+Note: 90% coverage is temporary and I will move it to 100% as soon as I have one free hour.
 
 I started working on this problem on a Friday evening.
 
