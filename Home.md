@@ -1,6 +1,6 @@
 Note: I will rename this repo from crdt to lww.
 
-Note: 90% coverage is temporary and I will move it to 100% as soon as I have one free hour.
+Note: I am cleaning the code from time to time when I find free time. Main point is making creation of new underlying sets as easy and as independent from lww package as possible.
 
 I started working on this problem on a Friday evening.
 
