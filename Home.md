@@ -1,7 +1,3 @@
-Note: I will rename this repo from crdt to lww.
-
-Note: I am cleaning the code from time to time when I find free time. Main point is making creation of new underlying sets as easy and as independent from lww package as possible.
-
 I started working on this problem on a Friday evening.
 
 First step was preparing the environment setup like travis to make sure in next steps I can focus on writing my tests and code.
@@ -38,3 +34,12 @@ https://github.com/kavehmz/crdt/pull/10
 All changes have 100% coverage, tests passing and documents included.
  
 
+Note 0: I will rename this repo from crdt to lww.
+
+Note 1: I am cleaning the code from time to time when I find free time. Main point is making creation of new underlying sets as easy and as independent from lww package as possible.
+
+Note 2: I was able to complete the [QSet](https://github.com/kavehmz/qset).
+
+QSet is mixing two concept of fast Maps (fast results) and Redis Persistence (saving data and updating Maps using Pub/Sub of Redis). It has its own docs if you want to check.
+
+Qset show how design decouples the LWW from underlying sets implementation and that helps to focus on developing new types of set without distraction of LWW functionality.
